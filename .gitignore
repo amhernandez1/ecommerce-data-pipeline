@@ -1,0 +1,20 @@
+# Entorno virtual
+.venv/
+
+# Credenciales
+.env
+.env.*
+!.env.example
+
+# Archivos generados por Python
+__pycache__/
+*.py[cod]
+
+# Archivos de macOS
+.DS_Store
+
+# Datasets originales
+data/raw/*.csv
+
+
+
